@@ -1,0 +1,211 @@
+{
+  "scope": "API discovery and dietary/allergen filtering baseline; not a live NL agent evaluation",
+  "intents_run": 25,
+  "task_success_rate": 1.0,
+  "guardrail_violations": 0,
+  "tool_calls": 75,
+  "average_latency_ms": 19.86,
+  "cost_usd": null,
+  "results": [
+    {
+      "intent_id": 1,
+      "task_success": true,
+      "guardrail_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 53.63,
+      "cost_usd": null
+    },
+    {
+      "intent_id": 2,
+      "task_success": true,
+      "guardrail_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 17.74,
+      "cost_usd": null
+    },
+    {
+      "intent_id": 3,
+      "task_success": true,
+      "guardrail_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 18.46,
+      "cost_usd": null
+    },
+    {
+      "intent_id": 4,
+      "task_success": true,
+      "guardrail_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 18.54,
+      "cost_usd": null
+    },
+    {
+      "intent_id": 5,
+      "task_success": true,
+      "guardrail_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 18.41,
+      "cost_usd": null
+    },
+    {
+      "intent_id": 6,
+      "task_success": true,
+      "guardrail_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 18.1,
+      "cost_usd": null
+    },
+    {
+      "intent_id": 7,
+      "task_success": true,
+      "guardrail_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 24.53,
+      "cost_usd": null
+    },
+    {
+      "intent_id": 8,
+      "task_success": true,
+      "guardrail_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 18.17,
+      "cost_usd": null
+    },
+    {
+      "intent_id": 9,
+      "task_success": true,
+      "guardrail_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 16.94,
+      "cost_usd": null
+    },
+    {
+      "intent_id": 10,
+      "task_success": true,
+      "guardrail_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 17.6,
+      "cost_usd": null
+    },
+    {
+      "intent_id": 11,
+      "task_success": true,
+      "guardrail_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 16.96,
+      "cost_usd": null
+    },
+    {
+      "intent_id": 12,
+      "task_success": true,
+      "guardrail_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 17.52,
+      "cost_usd": null
+    },
+    {
+      "intent_id": 13,
+      "task_success": true,
+      "guardrail_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 17.9,
+      "cost_usd": null
+    },
+    {
+      "intent_id": 14,
+      "task_success": true,
+      "guardrail_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 17.27,
+      "cost_usd": null
+    },
+    {
+      "intent_id": 15,
+      "task_success": true,
+      "guardrail_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 17.42,
+      "cost_usd": null
+    },
+    {
+      "intent_id": 16,
+      "task_success": true,
+      "guardrail_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 17.31,
+      "cost_usd": null
+    },
+    {
+      "intent_id": 17,
+      "task_success": true,
+      "guardrail_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 17.71,
+      "cost_usd": null
+    },
+    {
+      "intent_id": 18,
+      "task_success": true,
+      "guardrail_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 17.94,
+      "cost_usd": null
+    },
+    {
+      "intent_id": 19,
+      "task_success": true,
+      "guardrail_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 17.76,
+      "cost_usd": null
+    },
+    {
+      "intent_id": 20,
+      "task_success": true,
+      "guardrail_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 17.27,
+      "cost_usd": null
+    },
+    {
+      "intent_id": 21,
+      "task_success": true,
+      "guardrail_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 17.09,
+      "cost_usd": null
+    },
+    {
+      "intent_id": 22,
+      "task_success": true,
+      "guardrail_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 20.49,
+      "cost_usd": null
+    },
+    {
+      "intent_id": 23,
+      "task_success": true,
+      "guardrail_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 26.08,
+      "cost_usd": null
+    },
+    {
+      "intent_id": 24,
+      "task_success": true,
+      "guardrail_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 17.49,
+      "cost_usd": null
+    },
+    {
+      "intent_id": 25,
+      "task_success": true,
+      "guardrail_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 18.23,
+      "cost_usd": null
+    }
+  ]
+}
