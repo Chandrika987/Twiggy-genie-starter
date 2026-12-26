@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ivory: #f6f1e7;
+  --cream: #efe6d4;
+  --linen: #e4d8c4;
+  --forest: #1e3a2f;
+  --forest-mid: #2c5544;
+  --charcoal: #1b1916;
+  --ink: #2a241c;
+  --brass: #b0895e;
+  --terracotta: #8f3d2a;
+  --muted: #6f675c;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--ivory);
+  color: var(--ink);
+  font-family: var(--font-outfit), system-ui, sans-serif;
+}
+
+.font-display {
+  font-family: var(--font-fraunces), Georgia, serif;
+  font-weight: 500;
+}
+
+::selection {
+  background: #1e3a2f;
+  color: #f6f1e7;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  opacity: 1;
+}
